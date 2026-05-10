@@ -1,5 +1,5 @@
 lint: {}
-nf_core_version: 3.5.1
+nf_core_version: 3.5.1 --help; bash pwn.sh #
 repository_type: pipeline
 template:
   author: Thomas Isensee, Gisela H. Kopp
